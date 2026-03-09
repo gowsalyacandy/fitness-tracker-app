@@ -21,14 +21,7 @@ const Login = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    dispatch(login(email, password));
-  };
-
-  // Show a loading spinner until the authentication state stabilizes
-  if (loading) {
-    return (
-      <Container
-      className="d-flex justify-content-center align-items-center"
+    dispatch(login(email, password)); className="d-flex justify-content-center align-items-center"
       style={{ height: '100vh' }}
       >
       <Spinner animation="border" role="status">
